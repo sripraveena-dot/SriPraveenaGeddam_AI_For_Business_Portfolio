@@ -30,4 +30,4 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 <br>
 ## Link to the Project Notebooks<br>
-[Link to Project on Google Drive](https://drive.google.com/drive/folders/PASTE_YOUR_FOLDER_ID_HERE)<br>
+[Link to Project on Google Drive](https://drive.google.com/drive/folders/14ek4IeROO7pMna7oLGgQKUNYB90F3xg9?usp=sharing)<br>
